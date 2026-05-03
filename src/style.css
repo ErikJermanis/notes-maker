@@ -1,7 +1,7 @@
 :root {
   color: #20180f;
   background: #efe7da;
-  font-family: Inter, 'Segoe UI', Arial, sans-serif;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -233,14 +233,14 @@ textarea {
 }
 
 .page-cell {
-  padding: 4mm 3.5mm;
+  padding: 1.5mm 1.5mm;
   border-right: 1px solid #261a10;
   border-bottom: 1px solid #261a10;
   overflow: hidden;
   white-space: pre-wrap;
   word-break: break-word;
   text-align: left;
-  font-size: 12pt;
+  font-size: 4pt;
   line-height: 1.2;
   color: #181008;
 }
